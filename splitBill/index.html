@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Split Bill</title>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <div class="input-section">
+                <h2>Aplikasi Split Bill</h2>
+                <div class="form-box">
+                    <label for="inputTotal">Total Semua Harga</label>
+                    <br>
+                    <input type="text" id="inputTotal" class="input-box" placeholder="Contoh: 150000">
+                </div>
+                <div class="form-box">
+                    <label for="inputTotalOrang">Jumlah Orang Yang Bayar</label>
+                    <br>
+                    <input type="text" id="inputTotalOrang" class="input-box" placeholder="3">
+                </div>
+            </div>
+        <button id="btnTotal" class="btn-normal">Jumlahkan</button>
+        <div class="output-section">
+            <div class="form-box">
+                <span>Total Harga:</span>
+                <span id="outHarga"></span>
+            </div>
+            <div class="form-box">
+                <span>Harga per orang:</span>
+                <span id="outHargaOrang"></span>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
