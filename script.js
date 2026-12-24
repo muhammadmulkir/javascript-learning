@@ -183,24 +183,122 @@
 // // Challenge
 // console.log(`${mulki['first' + nameKey]} has ${mulki.friends.length} friends, and his best friend is called ${mulki.friends[0]}`);
 
-const mulki = {
-    firstName: 'Mulki',
-    lastName: 'Rasyad',
-    birthYear: 2006,
-    role: 'Student',
-    friends: ['Michael', 'Peter', 'Steven'],
-    hasDriverLicense: true,
+// const mulki = {
+//     firstName: 'Mulki',
+//     lastName: 'Rasyad',
+//     birthYear: 2006,
+//     role: 'Student',
+//     friends: ['Michael', 'Peter', 'Steven'],
+//     hasDriverLicense: true,
 
-    // calcAge: function(birthYear) {
-    //     calc = 2026 - birthYear;
-    //     return calc;
-    // }
+//     // calcAge: function(birthYear) {
+//     //     calc = 2026 - birthYear;
+//     //     return calc;
+//     // }
 
-    calcAge: function () {
-        console.log(this);
-        return 2026 - this.birthYear;
-    }
-};
+//     // calcAge: function () {
+//     //     console.log(this);
+//     //     return 2026 - this.birthYear;
+//     // }
 
-console.log(mulki.calcAge());
+//     calcAge: function () {
+//         this.age = 2026 - this.birthYear;
+//         return this.age;
+//     },
+
+//     getSummary : function() {
+//         return `${this.firstName} is a ${this.age}-year old ${this.role}, and he has ${this.hasDriverLicense ? 'a' : 'no'} driver's license.` 
+//     } 
+// };
+
+// console.log(mulki.calcAge());
+
+// console.log(mulki.age);
+// console.log(mulki.getSummary());
 // console.log(mulki['calcAge'](2006));
+
+// for (let rep = 0; rep < 30; rep++) {
+//     console.log(`Litfting weights repetition ${rep+1} 🏋️‍♀️`);
+// }
+
+// const mulki = [
+//     'Mulki',
+//     'Rasyad',
+//     2026 - 2006,
+//     'Student',
+//     ['Michael', 'Peter', 'Steven'],
+//     true
+// ];
+
+// const types = [];
+
+// for (let i = 0; i < mulki.length; i++) {
+//     console.log(mulki[i], typeof mulki[i]);
+
+//     // types[i] = typeof mulki[i];
+//     types.push(typeof mulki[i]);
+// }
+
+// console.log(types);
+
+// const years = [1991, 1994, 1998, 2002, 2008];
+// const ages = [];
+
+// for (let i = 0; i < years.length; i++) {
+//     ages[i] = 2026 - years[i];
+// }
+// console.log(ages);
+
+// for (let i = 0; i < mulki.length; i++) {
+//     if (typeof mulki[i] !== 'string') continue;
+
+//     console.log(mulki[i]);
+// }
+
+// for (let i = 0; i < mulki.length; i++) {
+//     if (typeof mulki[i] === 'number') break;
+
+//     console.log(mulki[i]);
+// }
+
+// const mulki = [
+//     'Mulki',
+//     'Rasyad',
+//     2026 - 2006,
+//     'Student',
+//     ['Michael', 'Peter', 'Steven'],
+//     true
+// ];
+
+// for (let i = mulki.length - 1; i >= 0; i--) {
+//     console.log(mulki[i]);
+// }
+
+// for (let i = 1; i < 4; i++) {
+//     console.log(`------ Starting Exercise ------ ${i}`);
+//     for (let j = 1; j < 6; j++) {
+//         console.log(`Exercise ${i}: Litfting weight repetition ${j} 🏋️‍♀️`);
+//     }
+// }
+
+// let rep = 1;
+
+// while (rep <= 10) {
+//     console.log(`Litfting weights repetition ${rep} 🏋️‍♀️`);
+//     rep++;
+// }
+
+// let dice = Math.trunc(Math.random() * 6) + 1;
+// let i = 0;
+
+// while (dice != 6 && i != 4) {
+//     console.log(`Rolling dice again, until 6! (Right now: ${dice})`);
+//     dice = Math.trunc(Math.random() * 6) + 1;
+//     i++
+// }
+
+// if (dice == 6) {
+//     console.log('You got the prize! got 6');
+// } else {
+//     console.log('You failed 5 times...');
+// }
